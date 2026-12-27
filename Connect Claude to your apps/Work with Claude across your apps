@@ -1,0 +1,11 @@
+A connector is a link that gives Claude direct access to the live information in your apps. Through a connector, Claude can search, compare, and analyze what's in your files. And with some connectors, Claude can even create, update, and organize your work in the app.
+
+
+Here's what that access makes possible:
+
+
+Up-to-date information: Claude searches your apps when you ask, so you're working from the latest version.
+Sources you can check: It can point to the file or message behind an answer, so you can confirm it before you use it.
+Changes you can approve: With some connectors, it can send a message or update a file, and you decide whether it asks first, so the work gets finished where your team will see it.
+
+You can hand Claude a task before you know where the information lives. Ask how a decision got made, and Claude can trace it through months of email and team chat, with a link to each message.
