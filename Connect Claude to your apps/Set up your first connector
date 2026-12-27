@@ -1,0 +1,15 @@
+You can discover over a thousand connectors and see what each can do in the Connectors Directory. Start by connecting the apps you use the most, such as your drive, your project management app, or your calendar.
+
+
+You can set up a connector in a few steps. Here's how it works with your email:
+
+
+Find the connector: Open Connectors in Claude, and search for your email provider.
+Connect your account: If it isn't already connected, add the connector, and follow the prompts to sign in and approve access.
+Ask Claude for what you need: You can ask, "Which customers changed their orders this week?" Then have Claude draft a reply to each one to confirm the change. Once the replies look right, have Claude send them.
+
+Here's how to manage your connectors as you work:
+
+
+Change what Claude can do: On the connector's page, you can turn each action on or off, and choose whether Claude asks you before it takes that action.
+Connect only apps you trust: A connector lets an outside app into your work, and an unsafe one can put that work at risk. Choose connectors from sources you trust, such as the Connectors Directory, and give each one only the access it needs.
