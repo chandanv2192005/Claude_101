@@ -1,0 +1,8 @@
+A conversation with Claude starts with a prompt, the message that tells Claude what you need. Claude can take one prompt in many different directions, so set a clear goal by telling it:
+
+
+What you want: Name the result and what it has to achieve. You can say, "Write a memo that helps leadership decide what to fix first."
+What good looks like: Describe the standards you'll judge the result by, such as its length or its order. You can say, "Keep it to one page, and start with the recommendation."
+
+When Claude knows both, the first draft can start close to the work you have in mind, and you can measure it against your standards.
+
