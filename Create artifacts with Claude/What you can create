@@ -1,0 +1,15 @@
+To turn an idea into an artifact, describe what you want in any conversation with Claude. Here are some of the types you can make:
+
+Type	Try asking	What you get
+Docs	"Write up what we decided as a doc."	A draft built from your previous work
+Slides	"Turn that doc into five slides."	A deck you can refine and present
+Design	"Mock up the booking page we just described."	A design you can click through like the real page
+Data	"Build a dashboard of our open orders."	A set of charts you can refresh as orders come in
+Sheets	"Turn last year's expenses into a budget for next year."	A spreadsheet you can update as costs change
+Whiteboards	"Sort our ideas into themes on a whiteboard."	A board your team can use for brainstorming
+
+To learn more about other kinds, such as animations, and what your plan includes, read What are artifacts and how do I use them?
+
+
+Your artifacts are saved in one place, so you build a library of work you can pick up again with Claude.
+
