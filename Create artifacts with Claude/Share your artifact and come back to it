@@ -1,0 +1,27 @@
+An artifact stays private until you share it. When you do, people open the same page and see the current version, so your team can build on each other's work.
+
+Access you can give	Pro, Max, or Ultra	Team or Enterprise
+View	Anyone with the link	People in your organization you share it with
+Comment or edit	People you invite by email (beta)	People in your organization you give Commenter or Editor access
+Add or change its data	Not available	People in your organization you give Contributor access, in artifacts that save data
+Ask Claude for changes	People you give Editor access, in docs and sheets	People in your organization you give Editor access
+
+On the Free plan, you can share docs, slides, and sheets with anyone who has the link, once your account is 30 days old.
+
+On a Team or Enterprise plan?
+
+When you share an artifact with everyone in your organization, you can choose whether it shows up on Explore, if your organization has Explore turned on. If your organization allows it, you can also share and collaborate on artifacts with people outside it.
+
+
+When you share an artifact, people can see the artifact and its comments, but not your conversation with Claude. People who open it by link from outside your organization, or without signing in, see the artifact but not its comments. To learn more about working on an artifact together, read Collaborate with your team in Claude artifacts.
+
+
+With some older artifacts on Team and Enterprise plans, though, people can also open the files from your conversation, so check those files before you share. To see which older artifacts share your files and how sharing works on your plan, read Share artifacts.
+
+
+In addition to sharing directly from Claude, you can export work that's going to live in another app. The formats depend on the artifact: A doc can become a Word file or a Google Doc, and a deck can become a PowerPoint file. To see every format for an artifact, open the menu by its title and select Export. Keep in mind that an export is a copy, so later changes in Claude won't appear in it.
+
+
+When you're working on an artifact, you and Claude can keep making it better. Explore the interactive below to see how your feedback changes a doc, a deck, a design, and a spreadsheet.
+
+Simulation: switch between a doc, slide deck, design mockup, and spreadsheet, and improve each by sending Claude a chat message or editing it directly, showing both paths update the same shared artifact.
