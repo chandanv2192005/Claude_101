@@ -1,0 +1,23 @@
+Consider building a project for work that:
+
+
+Comes up every week
+Takes more than one conversation to finish
+Is ongoing and builds on the same notes, files, and past work
+
+You can create a project in a few steps:
+
+
+Start a new project: Open Projects in Claude, start a new one, and give it a name, such as "Annual report."
+Enter what you want to work on: Describe your goal. You can write, "Publish our annual report this spring."
+Add context: Give Claude access to the specific context you want it to reference. Add the files or folders your work depends on, or connect a folder from your drive. You can always rely on your connectors, but adding the files that matter most gives every conversation the right starting point. For the report, that could be last year's documents and each department's results.
+
+Once your project is created, tell Claude what you'd like to work on first.
+
+
+Here's how to manage your project as you work:
+
+
+Keep your context up to date: Claude uses the context in your project each time you work together. If a file you uploaded changes, replace it with the new version. If a detail Claude remembers is out of date, tell Claude what's changed.
+Turn on memory: A project follows your account's memory setting, so turn it on in your settings if you want Claude to use memory in your project. On Team and Enterprise plans, your Owner decides whether memory is available. To learn more about memory, read Use Claude's chat search and memory to build on previous context.
+Share it with your team: To learn when and how you can share a project, read Manage project visibility and sharing.
